@@ -30,9 +30,11 @@ ansible --version
 #To Run:
 #ansible-playbook {playbook_name}.yml
 ```
+
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/95e82e8c-c000-4884-acb7-f26c00f243a1)
 ***
-2) Inventory Variables in absible playbook.
+
+#### Inventory Variables in absible playbook.
 
 ```yml
 #play1.yml
@@ -56,7 +58,8 @@ Ini_variable: "This is inventory variable"
 
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/fc2ddfe8-2e92-44b0-b859-0aab2a65cb8b)
 ***
-3) Special/Magic variable.
+
+#### Special/Magic variable.
 
 ```yml
 ---
@@ -73,9 +76,12 @@ Ini_variable: "This is inventory variable"
 
 #Get more magic variable from here https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html
 ```
+
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/4bce2f9a-3fd7-49ab-9b2a-b75abbf7a770)
+
 ***
-4) Register as Variable in ansible.
+
+#### Register as Variable in ansible.
 
 ```yml
 ---
@@ -96,7 +102,8 @@ Ini_variable: "This is inventory variable"
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/91987798-dd25-4300-a82a-b5676585a4f3)
 
 ***
-5) interactive input:prompt
+
+#### interactive input:prompt
 
 ```yml
 ---
@@ -115,8 +122,10 @@ Ini_variable: "This is inventory variable"
 
 ```
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/820a3c13-24a2-4eec-a5bb-f56c6d41b6be)
+
 ***
-6) when condition in ansible.
+
+#### when condition in ansible.
 
 ```yml
 ---
@@ -137,8 +146,10 @@ Ini_variable: "This is inventory variable"
 
 ```
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/999c0412-a7a5-4b78-b2d5-b907b298dbf3)
+
 ***
-7) with_items for multiple items.
+
+#### with_items for multiple items.
 
 ```yml
 ---
@@ -160,9 +171,10 @@ Ini_variable: "This is inventory variable"
 
 ```
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/fc8eecd6-2792-4737-ac2e-c8b03965f2c9)
+
 ***
 
-8) Verifying packages installation.
+#### Verifying packages installation.
 
 ```yml
 ---
