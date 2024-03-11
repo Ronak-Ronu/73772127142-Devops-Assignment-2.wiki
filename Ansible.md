@@ -5,14 +5,16 @@
 [ Installing Ansible on specific operating systems](https://docs.ansible.com/ansible/latest/installation_guide/installation_distros.html#installing-ansible-on-specific-operating-systems)
 ***
 ### Getting Started with ansible commands.
-1) Ansible Version
+#### Ansible Version
 ```yml
 ansible --version
 ```
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/a68c01ab-f913-4cd8-9f51-faeb075be79d)
 *** 
 ### Let's play with ansible playbook (.yml) .
-1) Local Variables in absible playbook.
+
+#### Local Variables in absible playbook.
+
 ```yml
 #create {playbook_name}.yml for ansible playbook. 
 ---
