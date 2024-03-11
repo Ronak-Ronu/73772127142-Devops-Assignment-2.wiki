@@ -72,4 +72,25 @@ Ini_variable: "This is inventory variable"
 #Get more magic variable from here https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html
 ```
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/4bce2f9a-3fd7-49ab-9b2a-b75abbf7a770)
+***
+4) Register as Variable in ansible.
+
+```yml
+---
+- name: register_variable_in_ansible
+  hosts: localhost
+  tasks:
+    - name: get versions
+      shell: |
+        python3 --version
+        git --version
+        ansible --version
+      register: version_list
+    - name: console the versions
+      debug:
+        msg : "{{version_list.stdout_lines}}"
+
+```
+![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/91987798-dd25-4300-a82a-b5676585a4f3)
+
 
