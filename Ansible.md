@@ -93,4 +93,92 @@ Ini_variable: "This is inventory variable"
 ```
 ![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/91987798-dd25-4300-a82a-b5676585a4f3)
 
+***
+5) interactive input:prompt
 
+```yml
+---
+- name: promt_from_user_in_ansible
+  hosts: localhost
+  vars_prompt:
+    - name: username
+      prompt: enter your name
+      private: false
+    
+  tasks:
+    - name: console output
+      debug: 
+        msg:
+          "Hello {{username}} ."
+
+```
+![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/820a3c13-24a2-4eec-a5bb-f56c6d41b6be)
+***
+6) when condition in ansible.
+
+```yml
+---
+- name: promt_from_user_in_ansible
+  hosts: localhost
+  vars_prompt:
+    - name: username
+      prompt: enter your name
+      private: false
+    - name: password
+      prompt: enter your password
+  tasks:
+    - name: console output
+      debug: 
+        msg:
+          "Logged-in as {{username}} ."
+      when: password == "1234"
+
+```
+![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/999c0412-a7a5-4b78-b2d5-b907b298dbf3)
+***
+7) with_items for multiple items.
+
+```yml
+---
+- name: multiple_items
+  hosts: localhost
+  tasks:
+    - name: console multiple list of items
+      debug: 
+        msg: "Items {{item}}"
+      with_items:
+        - name: ronak
+          age: 21
+        - name: michale
+          age: 38
+        - name: dwight
+          age: 33
+        - name: jim
+          age: 30
+
+```
+![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/fc8eecd6-2792-4737-ac2e-c8b03965f2c9)
+***
+
+8) Verifying packages installation.
+
+```yml
+---
+
+- name: play_for_installation_checking
+  hosts: localhost
+
+  tasks:
+    - name: checking installation
+      apt:
+        name: "{{item}}"
+        state: present
+      with_items:
+        - python3
+        - ansible
+        - git
+      
+```
+![image](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/a627f2e1-6cbb-4c48-a1f6-498c950bef64)
+
+***
