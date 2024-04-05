@@ -23,7 +23,8 @@
 ---
 
 ### Running image at port 8000.
-- -p denotes port 8000
+- -d: stands for "detached mode"
+- -p: stands for "publish"
 ![Screenshot from 2024-04-05 03-47-20](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/be256034-79bd-485e-9d8b-291b2dc20cd4)
 ---
 
