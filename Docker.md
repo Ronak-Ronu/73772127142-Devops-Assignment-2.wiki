@@ -1,17 +1,20 @@
 ### Locate to directory
+locating to the directory which to be dockerize.
 ![Screenshot from 2024-04-05 03-40-22](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/d7699331-20c8-41b7-9694-790bb633adba)
 ---
 
 ### Creating Dockerfile
+creating a dockerfile for HTML web game.
 ![Screenshot from 2024-04-05 03-40-15](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/57fef69c-d0ad-4c60-8a1d-9f72a353218b)
 ---
 
 ### Building an Docker image
+creating a docker image for the game dino rock.
 ![Screenshot from 2024-04-05 03-45-49](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/9f54af92-76d4-43cf-8caf-a12e6f9cef21)
 ---
 
 ### Installing the httpd container/package.
-
+installing httpd to display the HTML webpage to given port.(8000)
 ![Screenshot from 2024-04-05 03-31-11](https://github.com/Ronak-Ronu/73772127142-Devops-Assignment-2/assets/112187817/ba3e7109-f781-4201-8cf9-28bed0026b6b)
 ---
 
